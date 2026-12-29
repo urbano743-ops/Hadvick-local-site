@@ -4,6 +4,8 @@ Hadvick Local is a Google Business Profile and website service for trades in BC'
 
 Live site: [https://www.hadvicklocal.ca](https://www.hadvicklocal.ca)
 
+The site has a Punjabi version at [https://www.hadvicklocal.ca/pa/](https://www.hadvicklocal.ca/pa/).
+
 This repository holds the static website. The site was built with Grok Build and is deployed on Cloudflare Pages.
 
 The business is run day to day by a team of Grok Bot agents, directed by a chief-of-staff bot. Those agents handle lead scanning, outreach and CRM, and fulfillment and reporting, with QA scripts.
