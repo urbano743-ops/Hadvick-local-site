@@ -12,4 +12,14 @@
     <xhtml:link rel="alternate" hreflang="pa" href="https://www.hadvicklocal.ca/pa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hadvicklocal.ca/"/>
   </url>
+  <url>
+    <loc>https://www.hadvicklocal.ca/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hadvicklocal.ca/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://www.hadvicklocal.ca/pa/privacy/"/>
+  </url>
+  <url>
+    <loc>https://www.hadvicklocal.ca/pa/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hadvicklocal.ca/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://www.hadvicklocal.ca/pa/privacy/"/>
+  </url>
 </urlset>
