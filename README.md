@@ -24,6 +24,6 @@ Then visit [http://localhost:8000](http://localhost:8000). A static server is th
 
 ## In-person visits
 
-Contact is by email. Peyton also visits clients in person at their shops or jobsites within the service area for profile setup or job photos. Visits are by appointment, arranged by email.
+Contact is by email. Peyton visits clients only in the Fraser Valley and Lower Mainland for profile setup or job photos. Visits are by appointment, arranged by email. Clients in other Southern BC areas, including Sea-to-Sky, Hope, and the Okanagan, are served by email.
 
 The Punjabi translation needs review by a native Punjabi speaker.
