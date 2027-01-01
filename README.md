@@ -21,3 +21,9 @@ python3 -m http.server 8000
 ```
 
 Then visit [http://localhost:8000](http://localhost:8000). A static server is the more reliable option, because this export loads CSS, fonts, and scripts from `/_next/`.
+
+## In-person visits
+
+Contact is by email. Peyton also visits clients in person at their shops or jobsites within the service area for profile setup or job photos. Visits are by appointment, arranged by email.
+
+The Punjabi translation needs review by a native Punjabi speaker.
