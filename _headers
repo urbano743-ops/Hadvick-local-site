@@ -18,3 +18,9 @@
 
 /pa/privacy/
   Cache-Control: public, max-age=0, must-revalidate
+
+/index.txt
+  X-Robots-Tag: noindex
+
+/pa/index.txt
+  X-Robots-Tag: noindex
